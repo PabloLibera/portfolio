@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pablo Libera DCV — Diseñador gráfico, web y contenido digital</title>
-  <meta name="description" content="Portfolio interactivo de Pablo Libera DCV. Diseño gráfico, sitios web, tiendas online, redes sociales y mantenimiento web." />
+  <meta name="description" content="Portfolio interactivo de Pablo Libera DCV. Branding, gráfica, sitios web, tiendas online y redes sociales." />
   <meta name="theme-color" content="#0d0705" />
 
-  <!-- Google Fonts: Space Grotesk, Manrope e Instrument Serif (cursiva) -->
+  <!-- Google Fonts: Montserrat y Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -24,9 +24,8 @@
       --text-sec: #d8c5b0;
       --border: rgba(247, 208, 112, 0.16);
       --border-strong: rgba(247, 208, 112, 0.36);
-      --font-display: 'Space Grotesk', sans-serif;
-      --font-body: 'Manrope', sans-serif;
-      --font-serif: 'Instrument Serif', serif;
+      --font-display: 'Montserrat', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -169,45 +168,67 @@
       left: 0;
       width: 100%;
       z-index: 60;
-      padding: 1.15rem 0;
+      padding: 1.05rem 0;
       transition: background-color 0.35s var(--ease-out), backdrop-filter 0.35s var(--ease-out), border-color 0.35s var(--ease-out), padding 0.35s var(--ease-out);
       border-bottom: 1px solid transparent;
     }
 
     .site-header.scrolled {
-      background-color: rgba(13, 7, 5, 0.78);
+      background-color: rgba(13, 7, 5, 0.82);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom-color: rgba(247, 208, 112, 0.12);
-      padding: 0.85rem 0;
+      border-bottom-color: rgba(247, 208, 112, 0.14);
+      padding: 0.78rem 0;
     }
 
     .header-inner {
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: flex-end;
     }
 
+    /* Identidad de marca lineal pajarito + pablolibera dsñ */
     .brand-logo {
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1.25rem;
-      letter-spacing: -0.03em;
-      color: var(--cream);
       display: inline-flex;
       align-items: center;
-      gap: 0.12rem;
+      gap: 0.55rem;
+      color: var(--cream);
+      transition: opacity 0.25s ease;
     }
 
-    .brand-dot {
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--amber);
-      box-shadow: 0 0 12px var(--amber), 0 0 22px rgba(239, 180, 91, 0.6);
-      margin-left: 2px;
-      transform: translateY(1px);
+    .brand-logo:hover {
+      opacity: 0.92;
+    }
+
+    .brand-bird-svg {
+      width: 34px;
+      height: 30px;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 0.95;
+    }
+
+    .brand-dsn {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--amber);
+      align-self: flex-end;
+      margin-bottom: 1px;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--cream);
     }
 
     .nav-desktop {
@@ -218,8 +239,9 @@
 
     .nav-link {
       font-family: var(--font-display);
-      font-size: 0.95rem;
-      font-weight: 500;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
       color: var(--text-sec);
       position: relative;
       padding: 0.35rem 0;
@@ -233,7 +255,7 @@
       bottom: 0;
       width: 100%;
       height: 2px;
-      background: linear-gradient(90deg, var(--copper), var(--gold));
+     /* background: linear-gradient(90deg, var(--copper), var(--gold));*/
       transform: scaleX(0);
       transform-origin: right center;
       transition: transform 0.35s var(--ease-out);
@@ -327,8 +349,8 @@
     }
 
     .mobile-drawer .nav-link {
-      font-size: 2rem;
-      font-weight: 700;
+      font-size: 1.9rem;
+      font-weight: 800;
       letter-spacing: -0.02em;
     }
 
@@ -353,7 +375,7 @@
     }
 
     .hero-content {
-      max-width: 610px;
+      max-width: 630px;
       position: relative;
       z-index: 6;
     }
@@ -362,12 +384,13 @@
       display: inline-flex;
       align-items: center;
       gap: 0.6rem;
-      padding: 0.42rem 0.95rem;
+      padding: 0.44rem 1rem;
       border-radius: 999px;
       background: rgba(36, 18, 10, 0.78);
       border: 1px solid var(--border);
+      font-family: var(--font-body);
       font-size: 0.82rem;
-      font-weight: 500;
+      font-weight: 600;
       color: var(--cream);
       margin-bottom: 1.35rem;
       backdrop-filter: blur(8px);
@@ -392,8 +415,8 @@
 
     .hero-kicker {
       font-family: var(--font-display);
-      font-size: 0.9rem;
-      font-weight: 600;
+      font-size: 0.88rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.16em;
       color: var(--amber);
@@ -402,22 +425,21 @@
 
     .hero-title {
       font-family: var(--font-display);
-      font-size: clamp(2.85rem, 6.2vw, 5.15rem);
-      font-weight: 700;
+      font-size: clamp(2.75rem, 6vw, 5rem);
+      font-weight: 900;
       line-height: 1.02;
-      letter-spacing: -0.035em;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
       color: var(--cream);
       margin-bottom: 1.5rem;
       text-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
     }
 
     .hero-title em {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-weight: 400;
+      font-style: normal;
+      font-weight: 800;
       color: var(--gold);
-      font-size: 1.08em;
-      letter-spacing: -0.01em;
+      letter-spacing: 0.02em;
     }
 
     .hero-intro {
@@ -428,24 +450,27 @@
       padding: 1.25rem 1.45rem;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-      max-width: 490px;
+      max-width: 500px;
       box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(251, 244, 234, 0.08);
     }
 
     .hero-hola {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.85rem;
-      line-height: 1.1;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.45rem;
+      line-height: 1.15;
       color: var(--gold);
       display: block;
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.28rem;
+      letter-spacing: -0.02em;
     }
 
     .hero-desc {
-      font-size: 1.05rem;
+      font-family: var(--font-body);
+      font-size: 1.04rem;
       color: var(--text-sec);
       line-height: 1.55;
+      font-weight: 500;
     }
 
     /* Respaldo SVG si WebGL no está disponible */
@@ -472,8 +497,8 @@
       background: rgba(36, 18, 10, 0.72);
       border: 1px solid var(--border);
       font-family: var(--font-display);
-      font-size: 0.72rem;
-      font-weight: 600;
+      font-size: 0.7rem;
+      font-weight: 700;
       letter-spacing: 0.14em;
       color: var(--text-sec);
       pointer-events: none;
@@ -501,7 +526,9 @@
       color: var(--gold);
       background: rgba(13, 7, 5, 0.55);
       animation: floatCue 2.4s ease-in-out infinite;
-      z-index: 6;
+      pointer-events: auto;
+      cursor: pointer;
+      z-index: 20;
     }
 
     @keyframes floatCue {
@@ -531,15 +558,16 @@
       box-shadow: 0 0 12px var(--gold);
     }
 
-    /* Sección Servicios */
+    /* Sección Servicios (#servicios) */
     .services {
       padding: clamp(5rem, 9vw, 8.5rem) 0;
       position: relative;
       z-index: 5;
+      scroll-margin-top: 72px;
     }
 
     .section-header {
-      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: clamp(2.5rem, 5vw, 3.75rem);
       display: flex;
       align-items: baseline;
       justify-content: space-between;
@@ -549,58 +577,94 @@
 
     .section-title {
       font-family: var(--font-display);
-      font-size: clamp(2.25rem, 4.5vw, 3.6rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
+      font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
       color: var(--cream);
       display: inline-block;
       position: relative;
+      will-change: transform, opacity, clip-path;
     }
 
-    .cards-stack {
-      display: flex;
-      flex-direction: column;
-      gap: clamp(1.75rem, 3.5vw, 2.75rem);
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(1.35rem, 2.5vw, 2rem);
+      perspective: 1400px; /* Habilita la profundidad 3D para las tarjetas */
     }
 
-    .card {
+    /* Tarjetas de servicio fieles a las 4 piezas gráficas */
+    .card.service-card {
       --mx: 50%;
       --my: 50%;
       position: relative;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      gap: clamp(1.75rem, 4vw, 3.5rem);
-      padding: clamp(1.75rem, 3.5vw, 3rem);
-      border-radius: 28px;
-      background: linear-gradient(150deg, rgba(36, 18, 10, 0.9), rgba(20, 10, 6, 0.94));
-      border: 1px solid var(--border);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(251, 244, 234, 0.06);
-      overflow: hidden;
-      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 430px;
+      padding: clamp(2rem, 3.2vw, 2.65rem);
+      border-radius: 26px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      overflow: visible; /* Permite profundidad 3D real sin aplanar translateZ */
+      color: #ffffff;
       transform-style: preserve-3d;
+      transform: perspective(1200px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1);
+      transition: transform 0.12s ease-out, border-color 0.35s ease, box-shadow 0.35s ease;
+      will-change: transform;
     }
 
-    /* Resplandor radial por puntero (--mx, --my) */
-    .card::before {
+    /* Transición más suave y con rebote cuando el mouse sale de la card */
+    .card.service-card.is-resetting {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    /* Brillo especular tipo vidrio 3D */
+    .card.service-card::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(520px circle at var(--mx) var(--my), rgba(247, 208, 112, 0.13), transparent 45%);
+      border-radius: 26px;
+      background: radial-gradient(520px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.24), transparent 52%);
       opacity: 0;
       transition: opacity 0.35s ease;
       pointer-events: none;
-      z-index: 1;
+      z-index: 4;
     }
 
-    /* Borde especular sutil siguiendo el puntero */
-    .card::after {
+    /* Elevación en el eje Z (parallax interno) */
+    .card.service-card .service-content {
+      position: relative;
+      z-index: 3;
+      max-width: 92%;
+      transform: translateZ(38px);
+      transform-style: preserve-3d;
+    }
+
+    .card.service-card .service-num {
+      transform: translateZ(18px);
+    }
+
+    .card.service-card .service-heading {
+      transform: translateZ(26px);
+    }
+
+    .card.service-card .service-highlight {
+      transform: translateZ(22px);
+    }
+
+    .card.service-card .service-footer {
+      transform: translateZ(16px);
+    }
+
+    .card.service-card::after {
       content: "";
       position: absolute;
       inset: 0;
-      border-radius: 28px;
+      border-radius: 26px;
       padding: 1px;
-      background: radial-gradient(320px circle at var(--mx) var(--my), rgba(247, 208, 112, 0.55), transparent 60%);
+      background: radial-gradient(320px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.65), transparent 60%);
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
       -webkit-mask-composite: xor;
       mask-composite: exclude;
@@ -610,466 +674,162 @@
       z-index: 2;
     }
 
-    .card:hover::before,
-    .card:hover::after {
+    .card.service-card:hover::before,
+    .card.service-card:hover::after {
       opacity: 1;
     }
 
-    .card:hover {
-      border-color: var(--border-strong);
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(251, 244, 234, 0.12);
+    .card.service-card:hover {
+      border-color: rgba(255, 255, 255, 0.38);
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.32);
     }
 
-    .card.rev .card-copy {
-      order: 2;
+    /* Degradados exactos de las 4 piezas gráficas */
+    .service-branding {
+      background: linear-gradient(145deg, #eb5241 0%, #c9382e 55%, #4a1512 100%);
     }
 
-    .card.rev .card-visual {
-      order: 1;
+    .service-grafica {
+      background: linear-gradient(145deg, #a62b94 0%, #7a1f73 55%, #2f0d42 100%);
     }
 
-    .card-copy {
+    .service-web {
+      background: linear-gradient(145deg, #6dc400 0%, #3ca64a 55%, #1c8573 100%);
+    }
+
+    .service-rrss {
+      background: linear-gradient(145deg, #6800ff 0%, #4b00e0 55%, #1f14b8 100%);
+    }
+
+    /* Icono SVG grande translúcido en esquina superior derecha */
+    .service-bg-icon {
+      position: absolute;
+      top: 1.1rem;
+      right: 1.15rem;
+      width: clamp(92px, 11vw, 128px);
+      height: clamp(92px, 11vw, 128px);
+      color: #ffffff;
+      opacity: 0.22;
+      pointer-events: none;
+      z-index: 1;
+      transition: transform 0.45s var(--ease-out), opacity 0.35s ease;
+    }
+
+    .card.service-card:hover .service-bg-icon {
+      opacity: 0.3;
+      transform: scale(1.05) rotate(-2deg);
+    }
+
+    .service-content {
       position: relative;
       z-index: 3;
+      max-width: 92%;
     }
 
-    .card-tag {
+    .service-num {
       display: inline-block;
       font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--amber);
-      margin-bottom: 0.85rem;
-    }
-
-    .card-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.55rem, 2.7vw, 2.2rem);
-      font-weight: 700;
-      line-height: 1.15;
-      letter-spacing: -0.025em;
-      color: var(--cream);
-      margin-bottom: 1rem;
-    }
-
-    .card-desc {
-      font-size: 1rem;
-      color: var(--text-sec);
-      line-height: 1.65;
-      margin-bottom: 1.35rem;
-    }
-
-    .maint-caps {
-      font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 600;
+      font-size: 0.72rem;
+      font-weight: 800;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--gold);
-      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.85);
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      margin-bottom: 1.4rem;
     }
 
-    /* Contenedor visual de cada tarjeta con retícula sutil */
-    .card-visual {
-      position: relative;
-      z-index: 3;
-      min-height: 270px;
-      border-radius: 20px;
-      background:
-        radial-gradient(rgba(247, 208, 112, 0.11) 1px, transparent 1px) 0 0 / 18px 18px,
-        radial-gradient(circle at 50% 45%, rgba(212, 123, 67, 0.18), rgba(13, 7, 5, 0.75) 75%);
-      border: 1px solid rgba(247, 208, 112, 0.14);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      overflow: hidden;
-    }
-
-    /* Mockups Redes Sociales */
-    .social-stage {
-      position: relative;
-      width: 100%;
-      height: 245px;
-      max-width: 360px;
-    }
-
-    .mock-post {
-      position: absolute;
-      left: 6%;
-      top: 14%;
-      width: 152px;
-      height: 152px;
-      border-radius: 16px;
-      background: linear-gradient(145deg, #2b150c, #160b06);
-      border: 1px solid rgba(247, 208, 112, 0.28);
-      padding: 0.75rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.5);
-      transform: rotate(-4deg);
-      transition: transform 0.45s var(--ease-out);
-    }
-
-    .card:hover .mock-post {
-      transform: rotate(-2deg) translateY(-4px);
-    }
-
-    .mock-badge {
-      align-self: flex-start;
+    .service-heading {
       font-family: var(--font-display);
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      padding: 0.2rem 0.5rem;
-      border-radius: 6px;
-      background: rgba(247, 208, 112, 0.14);
-      color: var(--gold);
+      font-size: clamp(2.1rem, 3.6vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: 1.05rem;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
     }
 
-    .mock-art {
-      height: 74px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--copper), var(--amber));
-      position: relative;
-      overflow: hidden;
-    }
-
-    .mock-art::after {
-      content: "";
-      position: absolute;
-      right: -12px;
-      bottom: -14px;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: rgba(13, 7, 5, 0.25);
-    }
-
-    .mock-lines span {
-      display: block;
-      height: 5px;
-      border-radius: 3px;
-      background: rgba(251, 244, 234, 0.22);
-      margin-top: 5px;
-    }
-
-    .mock-lines span:last-child {
-      width: 65%;
-    }
-
-    .mock-promo {
-      position: absolute;
-      left: 34%;
-      bottom: 8%;
-      width: 138px;
-      padding: 0.7rem 0.85rem;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--amber), var(--copper));
-      color: #160a05;
-      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.52);
-      transform: rotate(3deg);
-      z-index: 3;
-      transition: transform 0.45s var(--ease-out);
-    }
-
-    .card:hover .mock-promo {
-      transform: rotate(1deg) translateY(-5px);
-    }
-
-    .mock-promo strong {
-      display: block;
-      font-family: var(--font-display);
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      font-weight: 700;
-    }
-
-    .mock-promo span {
-      font-size: 0.76rem;
+    .service-text {
+      font-family: var(--font-body);
+      font-size: clamp(0.96rem, 1.15vw, 1.05rem);
       font-weight: 600;
-      opacity: 0.88;
+      line-height: 1.52;
+      color: rgba(255, 255, 255, 0.96);
+      margin-bottom: 1.75rem;
     }
 
-    .mock-story {
-      position: absolute;
-      right: 6%;
-      top: 8%;
-      width: 104px;
-      height: 184px;
-      border-radius: 18px;
-      background: linear-gradient(170deg, #32180d, #140905);
-      border: 1px solid rgba(247, 208, 112, 0.3);
-      padding: 0.65rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 20px 38px rgba(0, 0, 0, 0.55);
-      transform: rotate(5deg);
-      transition: transform 0.45s var(--ease-out);
-    }
-
-    .card:hover .mock-story {
-      transform: rotate(3deg) translateY(-6px);
-    }
-
-    .story-bars {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 3px;
-    }
-
-    .story-bars i {
-      height: 2px;
-      border-radius: 2px;
-      background: rgba(251, 244, 234, 0.35);
-    }
-
-    .story-bars i:first-child {
-      background: var(--gold);
-    }
-
-    .golden-heart {
-      position: absolute;
-      top: 6%;
-      left: 46%;
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: rgba(36, 18, 10, 0.92);
-      border: 1px solid var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      box-shadow: 0 8px 20px rgba(247, 208, 112, 0.28);
-      z-index: 4;
-      animation: heartFloat 3s ease-in-out infinite;
-    }
-
-    @keyframes heartFloat {
-      0%, 100% { transform: translateY(0) scale(1); }
-      50% { transform: translateY(-5px) scale(1.06); }
-    }
-
-    /* Mockups Web & Tienda Online */
-    .web-stage {
-      position: relative;
-      width: 100%;
-      height: 240px;
-      max-width: 380px;
-    }
-
-    .mock-browser {
-      width: 88%;
-      height: 195px;
-      border-radius: 14px;
-      background: #170b06;
-      border: 1px solid rgba(247, 208, 112, 0.25);
-      box-shadow: 0 20px 42px rgba(0, 0, 0, 0.55);
-      overflow: hidden;
-    }
-
-    .browser-bar {
-      height: 28px;
-      background: rgba(36, 18, 10, 0.9);
-      border-bottom: 1px solid rgba(247, 208, 112, 0.12);
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0 0.75rem;
-    }
-
-    .browser-dots {
-      display: flex;
-      gap: 4px;
-    }
-
-    .browser-dots span {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: rgba(251, 244, 234, 0.28);
-    }
-
-    .browser-dots span:first-child { background: var(--copper); }
-    .browser-dots span:nth-child(2) { background: var(--amber); }
-
-    .browser-url {
-      flex: 1;
-      height: 15px;
-      border-radius: 99px;
-      background: rgba(13, 7, 5, 0.7);
-      font-size: 0.62rem;
-      color: var(--text-sec);
-      display: flex;
-      align-items: center;
-      padding: 0 0.6rem;
+    .service-highlight {
       font-family: var(--font-display);
+      font-size: clamp(1.22rem, 1.9vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+      color: #ffffff;
     }
 
-    .browser-body {
-      padding: 0.85rem;
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 0.75rem;
-      height: calc(100% - 28px);
+    .service-highlight-sub {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.94);
+      margin-top: 0.35rem;
     }
 
-    .browser-hero-box {
-      border-radius: 10px;
-      background: linear-gradient(145deg, rgba(212, 123, 67, 0.25), rgba(36, 18, 10, 0.7));
-      border: 1px solid rgba(247, 208, 112, 0.16);
-      padding: 0.65rem;
+    /* Pie de tarjeta: línea horizontal/diagonal + marca de agua pajarito pablolibera dsñ */
+    .service-footer {
+      position: relative;
+      z-index: 3;
+      margin-top: 2.2rem;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      align-items: flex-end;
     }
 
-    .browser-pill {
-      width: 58%;
-      height: 16px;
-      border-radius: 99px;
-      background: linear-gradient(90deg, var(--amber), var(--gold));
-    }
-
-    .browser-grid-cards {
-      display: grid;
-      grid-template-rows: 1fr 1fr;
-      gap: 0.55rem;
-    }
-
-    .browser-mini {
-      border-radius: 9px;
-      background: rgba(36, 18, 10, 0.85);
-      border: 1px solid rgba(247, 208, 112, 0.14);
-    }
-
-    .mock-phone {
-      position: absolute;
-      right: 2%;
-      bottom: 4%;
-      width: 92px;
-      height: 164px;
-      border-radius: 18px;
-      background: #140905;
-      border: 1.5px solid var(--gold);
-      padding: 0.55rem;
-      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.65);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.45s var(--ease-out);
-    }
-
-    .card:hover .mock-phone {
-      transform: translateY(-6px);
-    }
-
-    .phone-notch {
-      width: 28px;
-      height: 4px;
-      border-radius: 4px;
-      background: rgba(251, 244, 234, 0.25);
-      margin: 0 auto 0.4rem;
-    }
-
-    .phone-banner {
-      height: 58px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--gold), var(--copper));
-    }
-
-    .phone-cta {
-      height: 18px;
-      border-radius: 99px;
-      background: rgba(247, 208, 112, 0.2);
-      border: 1px solid rgba(247, 208, 112, 0.45);
-    }
-
-    /* Panel Mantenimiento Web */
-    .maint-panel {
+    .service-line-ornament {
       width: 100%;
-      max-width: 360px;
-      background: rgba(18, 9, 5, 0.88);
-      border: 1px solid rgba(247, 208, 112, 0.22);
-      border-radius: 18px;
-      padding: 1.25rem;
-      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45);
+      height: 36px;
+      color: rgba(255, 255, 255, 0.42);
+      display: block;
+      margin-bottom: -0.35rem;
     }
 
-    .maint-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1.15rem;
-    }
-
-    .uptime-badge {
+    .service-watermark {
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      padding: 0.3rem 0.7rem;
-      border-radius: 999px;
-      background: rgba(74, 222, 128, 0.12);
-      border: 1px solid rgba(74, 222, 128, 0.35);
-      font-family: var(--font-display);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: #86efac;
+      color: rgba(255, 255, 255, 0.8);
     }
 
-    .uptime-badge i {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #4ade80;
+    .service-watermark svg {
+      width: 28px;
+      height: 24px;
     }
 
-    .maint-status {
-      font-size: 0.75rem;
-      color: var(--text-sec);
-    }
-
-    .metric-list {
+    .wm-text {
       display: flex;
       flex-direction: column;
-      gap: 0.9rem;
+      line-height: 0.92;
     }
 
-    .metric-head {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.8rem;
-      color: var(--cream);
-      margin-bottom: 0.35rem;
-      font-weight: 500;
-    }
-
-    .metric-val {
+    .wm-dsn {
       font-family: var(--font-display);
-      color: var(--gold);
-      font-weight: 700;
+      font-size: 0.56rem;
+      font-weight: 800;
+      align-self: flex-end;
+      letter-spacing: 0.04em;
     }
 
-    .metric-track {
-      width: 100%;
-      height: 7px;
-      border-radius: 99px;
-      background: rgba(251, 244, 234, 0.08);
-      overflow: hidden;
-    }
-
-    .metric-fill {
-      height: 100%;
-      border-radius: 99px;
-      background: linear-gradient(90deg, var(--copper), var(--amber), var(--gold));
-      width: var(--target-w, 95%);
-      transform-origin: left center;
+    .wm-name {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
     }
 
     /* Propuesta de valor (.value) */
@@ -1090,27 +850,26 @@
 
     .value-line {
       font-family: var(--font-display);
-      font-size: clamp(2.1rem, 5.4vw, 4.75rem);
-      font-weight: 700;
-      line-height: 1.06;
-      letter-spacing: -0.035em;
+      font-size: clamp(2.05rem, 5vw, 4.45rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
       color: var(--cream);
+      will-change: transform, opacity, clip-path;
     }
 
     .value-line:nth-child(2) {
-      padding-left: clamp(0rem, 7vw, 6.5rem);
+      padding-left: clamp(0rem, 6vw, 5.5rem);
     }
 
     .value-line:nth-child(3) {
-      padding-left: clamp(0rem, 14vw, 13rem);
+      padding-left: clamp(0rem, 12vw, 11rem);
     }
 
     .value-line em {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-weight: 400;
+      font-style: normal;
+      font-weight: 900;
       color: var(--gold);
-      font-size: 1.1em;
     }
 
     /* Formas geométricas poligonales con parallax */
@@ -1155,6 +914,7 @@
       text-align: center;
       position: relative;
       z-index: 5;
+      scroll-margin-top: 72px;
     }
 
     .contact-inner {
@@ -1167,10 +927,11 @@
 
     .contact-heading {
       font-family: var(--font-display);
-      font-size: clamp(3.2rem, 8.5vw, 6.8rem);
-      font-weight: 700;
-      line-height: 0.98;
-      letter-spacing: -0.04em;
+      font-size: clamp(3rem, 8vw, 6.4rem);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
       background: linear-gradient(135deg, var(--cream) 15%, var(--amber) 58%, var(--copper) 100%);
       -webkit-background-clip: text;
       background-clip: text;
@@ -1178,14 +939,17 @@
       margin-bottom: 1.25rem;
       display: inline-block;
       padding: 0 0.15em;
+      will-change: transform, opacity, clip-path, filter;
     }
 
     .contact-sub {
-      font-size: clamp(1.08rem, 2vw, 1.32rem);
+      font-family: var(--font-body);
+      font-size: clamp(1.06rem, 2vw, 1.28rem);
       color: var(--text-sec);
       max-width: 520px;
       margin-bottom: 2.35rem;
       line-height: 1.6;
+      font-weight: 500;
     }
 
     .cta-wa {
@@ -1194,14 +958,14 @@
       align-items: center;
       justify-content: center;
       gap: 0.75rem;
-      padding: 1.05rem 2.15rem;
+      padding: 1.08rem 2.2rem;
       border-radius: 999px;
       background: linear-gradient(135deg, var(--amber), var(--gold));
       color: #160904;
       font-family: var(--font-display);
-      font-size: 0.92rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
       box-shadow: 0 16px 38px rgba(239, 180, 91, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.55);
       overflow: hidden;
       transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease;
@@ -1262,12 +1026,17 @@
 
     /* Footer (.foot) */
     .foot {
+      width: 100%;
       border-top: 1px solid var(--border);
-      background: rgba(13, 7, 5, 0.88);
+      background: rgba(13, 7, 5, 0.9);
       backdrop-filter: blur(12px);
       padding: 3.25rem 0 2.25rem;
       position: relative;
       z-index: 6;
+    }
+
+    .foot .container {
+      max-width: 100%;
     }
 
     .foot-grid {
@@ -1282,25 +1051,13 @@
     .foot-brand {
       display: flex;
       flex-direction: column;
-      gap: 0.35rem;
-    }
-
-    .foot-id {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--cream);
-      letter-spacing: -0.02em;
-    }
-
-    .foot-id span {
-      color: var(--amber);
-      font-weight: 500;
+      gap: 0.6rem;
     }
 
     .foot-tagline {
       font-size: 0.88rem;
       color: var(--text-sec);
+      font-weight: 500;
     }
 
     .foot-col {
@@ -1311,19 +1068,21 @@
 
     .foot-label {
       font-family: var(--font-display);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.14em;
       color: var(--amber);
     }
 
     .foot-link {
-      font-size: 0.95rem;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 600;
       color: var(--cream);
       transition: color 0.25s ease;
       background: none;
       border: none;
-      font-family: inherit;
       text-align: left;
       cursor: pointer;
       padding: 0;
@@ -1376,11 +1135,11 @@
       background: rgba(36, 18, 10, 0.95);
       border: 1px solid var(--gold);
       color: var(--cream);
-      padding: 0.6rem 1.2rem;
+      padding: 0.6rem 1.25rem;
       border-radius: 999px;
       font-family: var(--font-display);
-      font-size: 0.82rem;
-      font-weight: 500;
+      font-size: 0.8rem;
+      font-weight: 700;
       box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
       opacity: 0;
       pointer-events: none;
@@ -1395,45 +1154,25 @@
 
     /* Responsive */
     @media (max-width: 920px) {
-      .hero {
-        align-items: flex-end;
-        padding: 0 0 3.25rem;
-      }
-
       .hero-grid {
         grid-template-columns: 1fr;
-        padding-top: 44svh;
-      }
-
-      .hero-content {
-        margin: 0 auto;
-        text-align: center;
-      }
-
-      .availability-badge {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-intro {
-        margin: 0 auto;
+        padding-top: 1rem;
       }
 
       .tree-aura {
         right: 50%;
         transform: translateX(50%);
-        top: 6vh;
+        top: 38vh;
         width: 82vw;
         height: 82vw;
       }
 
-      .card {
+      .services-grid {
         grid-template-columns: 1fr;
       }
 
-      .card.rev .card-copy,
-      .card.rev .card-visual {
-        order: initial;
+      .card.service-card {
+        min-height: 390px;
       }
 
       .foot-grid {
@@ -1473,18 +1212,155 @@
       }
     }
 
-    /* Respeto estricto por prefers-reduced-motion */
+    /* Las animaciones de títulos permanecen activas; solo se desactiva el halo de cursor si se prefiere movimiento reducido */
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
       .cursor-halo {
         display: none !important;
       }
     }
+
+    /* Animación confiable de títulos principales (CSS + IntersectionObserver) */
+    .title-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      clip-path: inset(0% 0% 100% 0%);
+      filter: blur(4px);
+      transition:
+        opacity 0.85s var(--ease-out),
+        transform 0.85s var(--ease-out),
+        clip-path 0.85s var(--ease-out),
+        filter 0.85s var(--ease-out);
+      will-change: opacity, transform, clip-path, filter;
+    }
+
+    .title-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      clip-path: inset(0% 0% 0% 0%);
+      filter: blur(0);
+    }
+
+    /* Revelado progresivo de H1 por foco de scroll */
+    .h1-scroll-reveal {
+      --h1-progress: 1;
+      opacity: calc(0.18 + var(--h1-progress) * 0.82);
+      transform: translateY(calc((1 - var(--h1-progress)) * 34px));
+      filter: blur(calc((1 - var(--h1-progress)) * 6px));
+      clip-path: inset(0% 0% calc((1 - var(--h1-progress)) * 100%) 0%);
+      will-change: opacity, transform, filter, clip-path;
+      transition: none;
+    }
+
+    .h1-scroll-reveal em {
+      display: inline-block;
+      transform: translateY(calc((1 - var(--h1-progress)) * 16px));
+      opacity: calc(0.15 + var(--h1-progress) * 0.85);
+      will-change: opacity, transform;
+    }
+
+    .value-line.title-reveal:nth-child(2) {
+      transition-delay: 0.14s;
+    }
+
+    .value-line.title-reveal:nth-child(3) {
+      transition-delay: 0.28s;
+    }
+
+    /* Animación de entrada y micro-interacción para subtítulos y encabezados de tarjeta */
+    .subtitle-reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      filter: blur(3px);
+      transition:
+        opacity 0.72s var(--ease-out),
+        transform 0.72s var(--ease-out),
+        filter 0.72s var(--ease-out);
+      will-change: opacity, transform, filter;
+    }
+
+    .subtitle-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    .service-card .service-heading {
+      transition: transform 0.35s var(--ease-out), letter-spacing 0.35s var(--ease-out), text-shadow 0.35s ease;
+    }
+
+    .service-card:hover .service-heading {
+      transform: translateZ(34px) translateX(4px);
+      letter-spacing: 0.01em;
+      text-shadow: 0 6px 24px rgba(255, 255, 255, 0.28);
+    }
+
+    .service-card .service-highlight {
+      transition: transform 0.35s var(--ease-out), opacity 0.35s ease;
+    }
+
+    .service-card:hover .service-highlight {
+      transform: translateZ(28px) translateX(4px);
+    }
+
+    /* Animación de entrada cinemática para títulos principales al cargar (Hero H1) */
+    @keyframes heroTitleReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(38px) scale(0.98);
+        clip-path: inset(0% 0% 100% 0%);
+        filter: blur(8px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        clip-path: inset(0% 0% 0% 0%);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes heroSubtitleReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+        letter-spacing: 0.24em;
+        filter: blur(4px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 0.16em;
+        filter: blur(0);
+      }
+    }
+
+    .hero-title-enter {
+      animation: heroTitleReveal 1s var(--ease-out) 0.18s both;
+      will-change: opacity, transform, clip-path, filter;
+    }
+
+    .hero-kicker-enter {
+      animation: heroSubtitleReveal 0.85s var(--ease-out) 0.08s both;
+      will-change: opacity, transform, letter-spacing, filter;
+    }
+
+    /* Efecto de subrayado dorado animado en títulos de sección */
+    .title-reveal::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 3px;
+      margin-top: 0.18em;
+     
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.9s var(--ease-out) 0.25s;
+    }
+
+    .title-reveal.is-visible::after {
+      transform: scaleX(1);
+    }
+
+
   </style>
 </head>
 <body>
@@ -1500,10 +1376,6 @@
   <!-- Header fijo -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#inicio" class="brand-logo" aria-label="Pablo Libera inicio">
-        pablolibera<span class="brand-dot" aria-hidden="true"></span>
-      </a>
-
       <nav class="nav-desktop" aria-label="Navegación principal">
         <a href="#inicio" class="nav-link on" data-nav="inicio">Inicio</a>
         <a href="#servicios" class="nav-link" data-nav="servicios">Servicios</a>
@@ -1537,9 +1409,9 @@
             <span>Disponible para nuevos proyectos</span>
           </div>
 
-          <p class="hero-kicker hero-anim">Diseñador gráfico</p>
+          <p class="hero-kicker hero-kicker-enter">Diseñador gráfico</p>
 
-          <h1 class="hero-title hero-anim">
+          <h1 class="hero-title hero-title-enter">
             Pablo Libera <em>DCV</em>
           </h1>
 
@@ -1579,159 +1451,96 @@
 
     <div class="section-divider" aria-hidden="true"></div>
 
-    <!-- Sección Servicios (#servicios) -->
+    <!-- Sección Servicios (#servicios) con las 4 piezas gráficas exactas -->
     <section class="services" id="servicios" aria-labelledby="serviciosTitle">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title" id="serviciosTitle">Servicios</h2>
+          <h2 class="section-title title-reveal" id="serviciosTitle">Servicios</h2>
         </div>
 
-        <div class="cards-stack">
-          <!-- Tarjeta 1: Redes sociales -->
-          <article class="card" data-tilt>
-            <div class="card-copy">
-              <span class="card-tag">01 · Redes sociales</span>
-              <h3 class="card-title">¿No tenés tiempo para mantener activas tus redes?</h3>
-              <p class="card-desc">
-                Diseño piezas visuales coherentes con tu identidad de marca, calendarios mensuales, placas promocionales e historias dinámicas pensadas para captar atención y generar comunidad.
+        <div class="services-grid">
+          <!-- Tarjeta 01: BRANDING -->
+          <article class="card service-card service-branding" data-tilt>
+            <div class="service-content">
+              <span class="service-num">01 · Identidad</span>
+              <h3 class="service-heading">BRANDING</h3>
+              <p class="service-text">
+                Creemos identidades visuales que cuenten quién sos, no solo cómo te ves. Naming, logo, paleta, tipografías y universo visual.
+              </p>
+              <p class="service-highlight">
+                Tu marca,<br />tu identidad.
               </p>
             </div>
 
-            <div class="card-visual" aria-hidden="true">
-              <div class="social-stage">
-                <div class="golden-heart">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-                  </svg>
-                </div>
-
-                <div class="mock-post">
-                  <span class="mock-badge">POST 1:1</span>
-                  <div class="mock-art"></div>
-                  <div class="mock-lines">
-                    <span></span>
-                    <span></span>
-                  </div>
-                </div>
-
-                <div class="mock-promo">
-                  <strong>PROMO</strong>
-                  <span>Lanzamiento &amp; Oferta</span>
-                </div>
-
-                <div class="mock-story">
-                  <div class="story-bars">
-                    <i></i><i></i><i></i>
-                  </div>
-                  <span class="mock-badge">9:16</span>
-                  <div class="mock-lines">
-                    <span></span>
-                    <span></span>
-                  </div>
-                </div>
-              </div>
+            <div class="service-footer" aria-hidden="true">
+              <svg class="service-line-ornament" viewBox="0 0 320 42" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="0" y1="8" x2="320" y2="8" />
+                <line x1="258" y1="8" x2="236" y2="42" />
+              </svg>
             </div>
           </article>
 
-          <!-- Tarjeta 2: Tiendas online y sitios web (.rev) -->
-          <article class="card rev" data-tilt>
-            <div class="card-copy">
-              <span class="card-tag">02 · Tiendas online y sitios web</span>
-              <h3 class="card-title">¿Ya tenés tu tienda online? ¿Ya tenés tu sitio?</h3>
-              <p class="card-desc">
-                Desarrollo sitios web a medida y tiendas e-commerce autogestionables, rápidos y adaptados a celulares, enfocados en convertir visitas en consultas y ventas reales.
+          <!-- Tarjeta 02: GRÁFICA -->
+          <article class="card service-card service-grafica" data-tilt>
+            <div class="service-content">
+              <span class="service-num">02 · Editorial &amp; Print</span>
+              <h3 class="service-heading">GRÁFICA</h3>
+              <p class="service-text">
+                Folletos, flyers, presentaciones, cartelería, merchandising, portadas, catálogos.
+              </p>
+              <p class="service-highlight">
+                Lo que necesites<br />impreso.
               </p>
             </div>
 
-            <div class="card-visual" aria-hidden="true">
-              <div class="web-stage">
-                <div class="mock-browser">
-                  <div class="browser-bar">
-                    <div class="browser-dots">
-                      <span></span><span></span><span></span>
-                    </div>
-                    <div class="browser-url">pablolibera.com.ar</div>
-                  </div>
-                  <div class="browser-body">
-                    <div class="browser-hero-box">
-                      <div class="mock-lines">
-                        <span></span>
-                        <span></span>
-                      </div>
-                      <div class="browser-pill"></div>
-                    </div>
-                    <div class="browser-grid-cards">
-                      <div class="browser-mini"></div>
-                      <div class="browser-mini"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="mock-phone">
-                  <div class="phone-notch"></div>
-                  <div class="phone-banner"></div>
-                  <div class="mock-lines">
-                    <span></span>
-                    <span></span>
-                  </div>
-                  <div class="phone-cta"></div>
-                </div>
-              </div>
+            <div class="service-footer" aria-hidden="true">
+              <svg class="service-line-ornament" viewBox="0 0 320 42" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="0" y1="8" x2="320" y2="8" />
+                <line x1="258" y1="8" x2="236" y2="42" />
+              </svg>
             </div>
           </article>
 
-          <!-- Tarjeta 3: Mantenimiento web -->
-          <article class="card" data-tilt>
-            <div class="card-copy">
-              <span class="card-tag">03 · Mantenimiento web</span>
-              <h3 class="card-title">¿Necesitás mantener tu sitio web?</h3>
-              <p class="card-desc">
-                Me encargo de que tu web esté siempre actualizada, veloz, protegida y funcionando sin interrupciones para que puedas enfocarte en tu negocio.
+          <!-- Tarjeta 03: WEB -->
+          <article class="card service-card service-web" data-tilt>
+            <div class="service-content">
+              <span class="service-num">03 · Desarrollo Digital</span>
+              <h3 class="service-heading">WEB</h3>
+              <p class="service-text">
+                Maquetado, html, css, Sitios CMS Wordpress y similares tiendas online / ecommerce.
               </p>
-              <p class="maint-caps">
-                Actualizaciones · Optimización · Seguridad · Correcciones · Contenidos · Soporte
+              <p class="service-highlight">
+                ¿Necesita su sitio?
+                <span class="service-highlight-sub">Configuración, instalación, diseño y programación integral.</span>
               </p>
             </div>
 
-            <div class="card-visual" aria-hidden="true">
-              <div class="maint-panel">
-                <div class="maint-top">
-                  <span class="uptime-badge"><i></i>UPTIME 99.9%</span>
-                  <span class="maint-status">Monitoreo activo</span>
-                </div>
+            <div class="service-footer" aria-hidden="true">
+              <svg class="service-line-ornament" viewBox="0 0 320 42" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="0" y1="8" x2="320" y2="8" />
+                <line x1="258" y1="8" x2="236" y2="42" />
+              </svg>
+            </div>
+          </article>
 
-                <div class="metric-list">
-                  <div class="metric-item">
-                    <div class="metric-head">
-                      <span>Velocidad &amp; Core Web Vitals</span>
-                      <span class="metric-val" data-count="98">98%</span>
-                    </div>
-                    <div class="metric-track">
-                      <div class="metric-fill" style="--target-w: 98%"></div>
-                    </div>
-                  </div>
+          <!-- Tarjeta 04: RRSS -->
+          <article class="card service-card service-rrss" data-tilt>
+            <div class="service-content">
+              <span class="service-num">04 · Social Media</span>
+              <h3 class="service-heading">RRSS</h3>
+              <p class="service-text">
+                Generación de contenido digital, Edición de video, publicación, promoción y creación.
+              </p>
+              <p class="service-highlight">
+                Viralizate
+              </p>
+            </div>
 
-                  <div class="metric-item">
-                    <div class="metric-head">
-                      <span>Seguridad &amp; Backups</span>
-                      <span class="metric-val" data-count="100">100%</span>
-                    </div>
-                    <div class="metric-track">
-                      <div class="metric-fill" style="--target-w: 100%"></div>
-                    </div>
-                  </div>
-
-                  <div class="metric-item">
-                    <div class="metric-head">
-                      <span>Actualizaciones &amp; Soporte</span>
-                      <span class="metric-val" data-count="96">96%</span>
-                    </div>
-                    <div class="metric-track">
-                      <div class="metric-fill" style="--target-w: 96%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div class="service-footer" aria-hidden="true">
+              <svg class="service-line-ornament" viewBox="0 0 320 42" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="0" y1="8" x2="320" y2="8" />
+                <line x1="258" y1="8" x2="236" y2="42" />
+              </svg>
             </div>
           </article>
         </div>
@@ -1748,9 +1557,9 @@
 
       <div class="container">
         <div class="value-lines">
-          <div class="value-line">Destacá tu negocio</div>
-          <div class="value-line">con diseño que <em>atrae,</em></div>
-          <div class="value-line">conecta y vende.</div>
+          <div class="value-line title-reveal">Destacá tu negocio</div>
+          <div class="value-line title-reveal">con diseño que <em>atrae,</em></div>
+          <div class="value-line title-reveal">conecta y vende.</div>
         </div>
       </div>
     </section>
@@ -1760,7 +1569,7 @@
     <!-- Contacto (#contacto) -->
     <section class="contact" id="contacto" aria-labelledby="escribimeTitle">
       <div class="container contact-inner">
-        <h2 class="contact-heading" id="escribimeTitle">Escribime</h2>
+        <h2 class="contact-heading title-reveal" id="escribimeTitle">Escribime</h2>
         <p class="contact-sub">
           Llevemos tu negocio al siguiente nivel y hagamos crecer tu marca.
         </p>
@@ -1800,8 +1609,7 @@
     <div class="container">
       <div class="foot-grid">
         <div class="foot-brand">
-          <div class="foot-id">dsñ / <span>pablolibera</span></div>
-          <p class="foot-tagline">Diseño gráfico · Diseño web · Contenido digital</p>
+          <p class="foot-tagline">Branding · Gráfica · Web · RRSS</p>
         </div>
 
         <div class="foot-col">
@@ -1917,7 +1725,7 @@
         }
       });
 
-      // Scroll suave nativo + interpolación cúbica para enlaces internos (#inicio, #servicios, #contacto)
+      // Scroll suave nativo + interpolación cúbica para enlaces internos
       let navAnimFrame = null;
 
       function smoothScrollToY(targetY, duration = 850) {
@@ -1979,34 +1787,166 @@
           if (burgerBtn && burgerBtn.getAttribute('aria-expanded') === 'true') {
             setMenuState(false);
           }
-          const topOffset = href === '#inicio' ? 0 : targetEl.getBoundingClientRect().top + window.scrollY - 64;
-          smoothScrollToY(topOffset);
+          const offset = href === '#inicio' ? 0 : -64;
+          const topOffset = href === '#inicio' ? 0 : targetEl.getBoundingClientRect().top + window.scrollY + offset;
+          if (window.lenis && typeof window.lenis.scrollTo === 'function') {
+            window.lenis.scrollTo(topOffset, {
+              duration: prefersReducedMotion ? 0 : 1.1,
+              immediate: prefersReducedMotion
+            });
+          } else {
+            smoothScrollToY(topOffset);
+          }
         });
       });
 
       const backTopBtn = document.getElementById('backTopBtn');
       if (backTopBtn) {
-        backTopBtn.addEventListener('click', () => smoothScrollToY(0));
+        backTopBtn.addEventListener('click', () => {
+          if (window.lenis && typeof window.lenis.scrollTo === 'function') {
+            window.lenis.scrollTo(0, {
+              duration: prefersReducedMotion ? 0 : 1.1,
+              immediate: prefersReducedMotion
+            });
+          } else {
+            smoothScrollToY(0);
+          }
+        });
       }
 
-      // Observador de sección activa (.on)
-      const sections = document.querySelectorAll('section[id]');
-      if ('IntersectionObserver' in window && sections.length) {
-        const navObserver = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const id = entry.target.getAttribute('id');
-              allNavLinks.forEach((link) => {
-                link.classList.toggle('on', link.dataset.nav === id);
+      // Animaciones confiables para los títulos principales (CSS + IntersectionObserver + fallback scroll)
+      const heroTitleEl = document.querySelector('.hero-title');
+      const allH1Els = document.querySelectorAll('h1');
+      const scrollRevealTitles = document.querySelectorAll('#serviciosTitle, .value-line, #escribimeTitle');
+      const scrollRevealSubtitles = document.querySelectorAll('.service-num, .service-heading, .service-text, .service-highlight, .contact-sub');
+
+      function updateH1ScrollReveal() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        allH1Els.forEach((h1) => {
+          if (prefersReducedMotion) {
+            h1.style.setProperty('--h1-progress', '1');
+            return;
+          }
+          const rect = h1.getBoundingClientRect();
+          // Progreso suave de 0 a 1 mientras el H1 está en foco de scroll
+          const start = vh * 0.96;
+          const end = vh * 0.58;
+          const raw = (start - rect.top) / Math.max(1, start - end);
+          const progress = Math.max(0, Math.min(1, raw));
+          // Curva easeOutCubic para entrada sedosa
+          const eased = 1 - Math.pow(1 - progress, 3);
+          h1.style.setProperty('--h1-progress', eased.toFixed(4));
+        });
+      }
+
+      function checkVisibleTitles() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        scrollRevealTitles.forEach((el) => {
+          if (el.classList.contains('is-visible')) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= vh * 0.92 && rect.bottom >= 0) {
+            el.classList.add('is-visible');
+          }
+        });
+        scrollRevealSubtitles.forEach((el) => {
+          if (el.classList.contains('is-visible')) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= vh * 0.94 && rect.bottom >= 0) {
+            el.classList.add('is-visible');
+          }
+        });
+      }
+
+      if (false) {
+        allH1Els.forEach((h1) => h1.style.setProperty('--h1-progress', '1'));
+        scrollRevealTitles.forEach((el) => el.classList.add('is-visible'));
+        scrollRevealSubtitles.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        // Mantenemos hero-title-enter para la entrada cinemática del H1 sin bloquearlo con clip-path estático
+        scrollRevealSubtitles.forEach((el) => {
+          el.classList.add('subtitle-reveal');
+          if (el.classList.contains('service-num')) {
+            el.style.transitionDelay = '0.05s';
+          } else if (el.classList.contains('service-heading')) {
+            el.style.transitionDelay = '0.14s';
+          } else if (el.classList.contains('service-text')) {
+            el.style.transitionDelay = '0.22s';
+          } else if (el.classList.contains('service-highlight')) {
+            el.style.transitionDelay = '0.30s';
+          } else if (el.classList.contains('contact-sub')) {
+            el.style.transitionDelay = '0.20s';
+          }
+        });
+        updateH1ScrollReveal();
+
+        // Títulos y subtítulos al hacer scroll: IntersectionObserver + verificación en scroll
+        if ('IntersectionObserver' in window) {
+          const titleObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
               });
+            },
+            {
+              threshold: 0.05,
+              rootMargin: '0px 0px -20px 0px'
             }
-          });
-        }, { rootMargin: '-38% 0px -48% 0px' });
+          );
 
-        sections.forEach((sec) => navObserver.observe(sec));
+          scrollRevealTitles.forEach((el) => titleObserver.observe(el));
+          scrollRevealSubtitles.forEach((el) => titleObserver.observe(el));
+        }
+
+        const onScrollReveal = () => {
+          updateH1ScrollReveal();
+          checkVisibleTitles();
+        };
+
+        window.addEventListener('scroll', onScrollReveal, { passive: true });
+        window.addEventListener('resize', onScrollReveal, { passive: true });
+        window.addEventListener('load', onScrollReveal);
+        setTimeout(onScrollReveal, 250);
       }
 
-      // Actualización de header, barra de progreso y botón flotante WhatsApp
+      // Otros elementos del hero con GSAP si está disponible
+      if (!prefersReducedMotion && window.gsap) {
+        gsap.fromTo(
+          '.hero-anim:not(.hero-title)',
+          { y: 24, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.85,
+            stagger: 0.1,
+            delay: 0.22,
+            ease: 'power3.out',
+            clearProps: 'all'
+          }
+        );
+
+        if (window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+          gsap.utils.toArray('.poly-shape').forEach((shape) => {
+            const shift = parseFloat(shape.dataset.parallax || '40');
+            gsap.to(shape, {
+              y: shift,
+              rotation: shift > 0 ? 18 : -18,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: '.value',
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: true
+              }
+            });
+          });
+        }
+      }
+
+      // Header scrolled, barra de progreso dorada y botón flotante de WhatsApp
       const siteHeader = document.getElementById('siteHeader');
       const scrollProgress = document.getElementById('scrollProgress');
       const waFloat = document.getElementById('waFloat');
@@ -2014,7 +1954,7 @@
       const contactSection = document.getElementById('contacto');
 
       function updateScrollUI() {
-        const sy = window.scrollY;
+        const sy = window.scrollY || window.pageYOffset || 0;
         const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
         const progress = Math.min(1, Math.max(0, sy / maxScroll));
 
@@ -2032,31 +1972,59 @@
       window.addEventListener('scroll', updateScrollUI, { passive: true });
       updateScrollUI();
 
-      // Resplandor radial por puntero (--mx, --my) y Tilt 3D sutil en tarjetas
-      const cards = document.querySelectorAll('.card');
+      // Observador de sección activa en el menú (.on)
+      const sections = document.querySelectorAll('section[id]');
+      if ('IntersectionObserver' in window && sections.length) {
+        const navObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              allNavLinks.forEach((link) => {
+                link.classList.toggle('on', link.dataset.nav === id);
+              });
+            }
+          });
+        }, { rootMargin: '-38% 0px -48% 0px' });
+
+        sections.forEach((sec) => navObserver.observe(sec));
+      }
+
+      // Efecto 3D Tilting Card con Mouse Tracking y profundidad interna (siempre activo)
+      const cards = document.querySelectorAll('.card.service-card[data-tilt]');
+      const MAX_TILT = 14; // Grados máximos de inclinación
+
       cards.forEach((card) => {
-        card.addEventListener('pointermove', (e) => {
+        card.addEventListener('mouseenter', () => {
+          card.classList.remove('is-resetting');
+        });
+
+        card.addEventListener('mousemove', (e) => {
           const rect = card.getBoundingClientRect();
           const x = e.clientX - rect.left;
           const y = e.clientY - rect.top;
+
+          // Actualizar posición del resplandor (glare)
           card.style.setProperty('--mx', `${x}px`);
           card.style.setProperty('--my', `${y}px`);
 
-          if (isFinePointer && !prefersReducedMotion) {
-            const normX = (x / rect.width) - 0.5;
-            const normY = (y / rect.height) - 0.5;
-            card.style.transform = `perspective(1100px) rotateX(${(-normY * 3.2).toFixed(2)}deg) rotateY(${(normX * 3.2).toFixed(2)}deg) translateY(-3px)`;
-          }
-        }, { passive: true });
+          // Normalizar coordenadas de -1 a 1
+          const normX = ((x / rect.width) - 0.5) * 2;
+          const normY = ((y / rect.height) - 0.5) * 2;
 
-        card.addEventListener('pointerleave', () => {
-          if (isFinePointer && !prefersReducedMotion) {
-            card.style.transform = 'perspective(1100px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-          }
-        }, { passive: true });
+          // Invertir Y para que la tarjeta se incline HACIA el puntero
+          const rotateX = (-normY * MAX_TILT).toFixed(2);
+          const rotateY = (normX * MAX_TILT).toFixed(2);
+
+          card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.03, 1.03, 1.03)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.classList.add('is-resetting');
+          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+        });
       });
 
-      // Cursor halo magnético
+      // Cursor halo magnético (evita ReferenceError en el loop 3D)
       const cursorHalo = document.getElementById('cursorHalo');
       let haloX = window.innerWidth * 0.5;
       let haloY = window.innerHeight * 0.5;
@@ -2069,123 +2037,6 @@
           cursorY = e.clientY;
           cursorHalo.classList.add('active');
         }, { passive: true });
-      }
-
-      // Magnetismo sutil en CTA principal
-      const ctaWhatsapp = document.getElementById('ctaWhatsapp');
-      if (ctaWhatsapp && isFinePointer && !prefersReducedMotion) {
-        ctaWhatsapp.addEventListener('pointermove', (e) => {
-          const rect = ctaWhatsapp.getBoundingClientRect();
-          const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
-          const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.24;
-          ctaWhatsapp.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
-        }, { passive: true });
-
-        ctaWhatsapp.addEventListener('pointerleave', () => {
-          ctaWhatsapp.style.transform = '';
-        }, { passive: true });
-      }
-
-      // Animaciones GSAP + ScrollTrigger
-      if (window.gsap && window.ScrollTrigger && !prefersReducedMotion) {
-        gsap.registerPlugin(ScrollTrigger);
-
-        gsap.from('.hero-anim', {
-          y: 26,
-          opacity: 0,
-          duration: 0.9,
-          stagger: 0.12,
-          ease: 'power3.out',
-          clearProps: 'transform,opacity'
-        });
-
-        gsap.utils.toArray('.card').forEach((card) => {
-          gsap.from(card, {
-            y: 36,
-            opacity: 0,
-            duration: 0.85,
-            ease: 'power3.out',
-            clearProps: 'opacity',
-            scrollTrigger: {
-              trigger: card,
-              start: 'top 86%',
-              once: true
-            }
-          });
-        });
-
-        // Barras y contadores en Mantenimiento web
-        const metricFills = document.querySelectorAll('.metric-fill');
-        const metricVals = document.querySelectorAll('.metric-val[data-count]');
-        if (metricFills.length) {
-          gsap.from(metricFills, {
-            scaleX: 0,
-            duration: 1.1,
-            stagger: 0.14,
-            ease: 'power2.out',
-            scrollTrigger: {
-              trigger: '.maint-panel',
-              start: 'top 85%',
-              once: true,
-              onEnter: () => {
-                metricVals.forEach((el) => {
-                  const target = parseInt(el.dataset.count, 10) || 100;
-                  const obj = { val: 0 };
-                  gsap.to(obj, {
-                    val: target,
-                    duration: 1.1,
-                    ease: 'power2.out',
-                    onUpdate: () => {
-                      el.textContent = `${Math.round(obj.val)}%`;
-                    }
-                  });
-                });
-              }
-            }
-          });
-        }
-
-        // Propuesta de valor + parallax poligonal
-        gsap.from('.value-line', {
-          y: 32,
-          opacity: 0,
-          duration: 0.85,
-          stagger: 0.14,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: '.value',
-            start: 'top 82%',
-            once: true
-          }
-        });
-
-        gsap.utils.toArray('.poly-shape').forEach((shape) => {
-          const shift = parseFloat(shape.dataset.parallax || '40');
-          gsap.to(shape, {
-            y: shift,
-            rotation: shift > 0 ? 18 : -18,
-            ease: 'none',
-            scrollTrigger: {
-              trigger: '.value',
-              start: 'top bottom',
-              end: 'bottom top',
-              scrub: true
-            }
-          });
-        });
-
-        gsap.from('.contact-inner > *', {
-          y: 28,
-          opacity: 0,
-          duration: 0.8,
-          stagger: 0.12,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: '.contact',
-            start: 'top 84%',
-            once: true
-          }
-        });
       }
 
       // =========================================================================
@@ -2284,15 +2135,12 @@
         const treeGroup = new THREE.Group();
         scene.add(treeGroup);
 
-        let baseTreeY = 0;
-
         function applyCameraOffset() {
           const isMobile = window.innerWidth <= 920;
           camera.aspect = window.innerWidth / Math.max(1, window.innerHeight);
           camera.updateProjectionMatrix();
           treeGroup.position.x = isMobile ? 0 : 2.35;
-          baseTreeY = isMobile ? 1.55 : 0;
-          treeGroup.scale.setScalar(isMobile ? 0.68 : 0.96);
+          treeGroup.scale.setScalar(isMobile ? 0.78 : 0.96);
         }
         applyCameraOffset();
 
@@ -2315,7 +2163,7 @@
           godRays.push({ mesh: rayMesh, phase: i * 1.4 });
         }
 
-        // Isla musgosa con estratos y base cónica facetada (doble de triángulos)
+        // Isla musgosa con estratos y base cónica facetada
         const islandTopGeo = new THREE.CylinderGeometry(1.85, 2.05, 0.28, 24);
         const islandTopMat = new THREE.MeshStandardMaterial({
           color: 0x3b5323,
@@ -2340,7 +2188,7 @@
         islandBase.position.y = -0.85;
         treeGroup.add(islandBase);
 
-        // Tronco y ramas principales con TubeGeometry y CatmullRomCurve3 (doble de resolución radial y tubular)
+        // Tronco y ramas principales con TubeGeometry y CatmullRomCurve3
         const barkMat = new THREE.MeshStandardMaterial({
           color: 0x5c3720,
           roughness: 0.9,
@@ -2387,38 +2235,51 @@
         buildBranch([[0.04, 0.28, -0.14], [0.18, 0.06, -0.68], [0.32, -0.02, -1.25]], 0.14, 0.03, 18);
         buildBranch([[-0.1, 0.26, -0.1], [-0.58, 0.06, -0.52], [-1.05, -0.02, -0.92]], 0.13, 0.03, 18);
 
-        // Follaje low-poly estilizado con mayor subdivisión (Icosahedron detail = 2)
+        // Follaje orgánico optimizado: racimos volumétricos + cientos de hojas instanciadas con variación tonal
         const canopyDefs = [
-          { pos: [0.02, 3.25, 0.05], rad: 0.92, scale: [1.12, 0.88, 1.05] },
-          { pos: [-0.95, 2.75, 0.22], rad: 0.68, scale: [1.08, 0.85, 1.0] },
-          { pos: [0.98, 2.95, -0.12], rad: 0.72, scale: [1.05, 0.86, 1.05] },
-          { pos: [-0.18, 3.35, -0.78], rad: 0.64, scale: [1.0, 0.85, 1.0] },
-          { pos: [0.32, 2.65, 0.68], rad: 0.56, scale: [1.05, 0.82, 1.0] }
+          // Copa principal (núcleo)
+          { pos: [0.02, 3.30, 0.04], rad: 0.78, scale: [1.15, 0.85, 1.08], count: 165 },
+          { pos: [-0.28, 3.12, 0.42], rad: 0.56, scale: [1.05, 0.80, 0.98], count: 95 },
+          { pos: [0.36, 3.05, 0.48], rad: 0.54, scale: [1.05, 0.78, 0.96], count: 90 },
+          // Rama izquierda (dejando libre el nido del hornero abajo)
+          { pos: [-1.02, 3.12, 0.14], rad: 0.44, scale: [1.05, 0.74, 0.95], count: 75 },
+          // Rama derecha alta
+          { pos: [0.96, 2.98, -0.10], rad: 0.68, scale: [1.10, 0.82, 1.04], count: 120 },
+          { pos: [1.18, 2.75, 0.22], rad: 0.42, scale: [1.02, 0.76, 0.94], count: 65 },
+          // Rama trasera
+          { pos: [-0.18, 3.38, -0.76], rad: 0.60, scale: [1.05, 0.82, 1.02], count: 95 },
+          // Copa inferior/frontal para dar densidad
+          { pos: [0.32, 2.68, 0.66], rad: 0.48, scale: [1.08, 0.76, 0.98], count: 75 },
+          // Brote superior
+          { pos: [0.08, 3.78, -0.10], rad: 0.42, scale: [1.02, 0.78, 0.96], count: 60 }
         ];
 
         const leafPalette = [
-          new THREE.Color(0x4b6e2f),
-          new THREE.Color(0x63893b),
-          new THREE.Color(0x7ba148),
-          new THREE.Color(0x8fb354),
-          new THREE.Color(0x3b5824)
+          new THREE.Color(0x2d4a1e), // verde bosque profundo (sombra)
+          new THREE.Color(0x416629), // verde medio oscuro
+          new THREE.Color(0x5b8236), // verde hoja natural
+          new THREE.Color(0x7ca345), // verde iluminado
+          new THREE.Color(0x9fc258), // brote cálido
+          new THREE.Color(0xc9b44a)  // toque dorado otoñal sutil
         ];
 
+        // 1) Núcleos internos suaves (más pequeños que antes) para evitar huecos vacíos entre hojas
         const canopyMeshes = [];
         canopyDefs.forEach((def, idx) => {
-          const geo = new THREE.IcosahedronGeometry(def.rad, 2);
+          const coreRad = def.rad * 0.68;
+          const geo = new THREE.IcosahedronGeometry(coreRad, 2);
           const pos = geo.attributes.position;
           const colors = new Float32Array(pos.count * 3);
           const v = new THREE.Vector3();
 
           for (let i = 0; i < pos.count; i++) {
             v.fromBufferAttribute(pos, i);
-            const jitter = 0.88 + Math.sin(v.x * 5.2 + idx) * 0.1 + Math.cos(v.y * 4.8 - idx) * 0.08;
+            const jitter = 0.86 + Math.sin(v.x * 5.8 + idx) * 0.09 + Math.cos(v.y * 5.1 - idx) * 0.07;
             v.multiplyScalar(jitter);
             pos.setXYZ(i, v.x, v.y, v.z);
 
-            const t = THREE.MathUtils.clamp((v.y / def.rad + 1) * 0.5, 0, 1);
-            const col = leafPalette[idx % leafPalette.length].clone().lerp(leafPalette[3], t * 0.65);
+            const t = THREE.MathUtils.clamp((v.y / coreRad + 1) * 0.5, 0, 1);
+            const col = leafPalette[0].clone().lerp(leafPalette[2], t * 0.85);
             colors[i * 3] = col.r;
             colors[i * 3 + 1] = col.g;
             colors[i * 3 + 2] = col.b;
@@ -2429,9 +2290,10 @@
 
           const mat = new THREE.MeshStandardMaterial({
             vertexColors: true,
-            roughness: 0.78,
-            emissive: new THREE.Color(0x1f2b0d),
-            emissiveIntensity: 0.25,
+            roughness: 0.88,
+            metalness: 0.0,
+            emissive: new THREE.Color(0x16210a),
+            emissiveIntensity: 0.18,
             flatShading: true
           });
 
@@ -2441,12 +2303,134 @@
           mesh.castShadow = true;
           mesh.receiveShadow = true;
           treeGroup.add(mesh);
-          canopyMeshes.push({ mesh, basePos: mesh.position.clone(), phase: idx * 1.3 });
+          canopyMeshes.push({ mesh, basePos: mesh.position.clone(), phase: idx * 1.15 });
         });
 
-        // Nido de hornero en la rama izquierda con orificio oscuro y luz interior cálida (doble de triángulos)
+        // 2) Textura procedural alfa de hoja estilizada realista (con nervadura central)
+        function createLeafAlphaTexture() {
+          const c = document.createElement('canvas');
+          c.width = 64;
+          c.height = 64;
+          const ctx = c.getContext('2d');
+          ctx.clearRect(0, 0, 64, 64);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.beginPath();
+          ctx.moveTo(32, 4);
+          ctx.bezierCurveTo(54, 16, 58, 42, 32, 60);
+          ctx.bezierCurveTo(6, 42, 10, 16, 32, 4);
+          ctx.closePath();
+          ctx.fill();
+
+          // Pequeña nervadura central sutil
+          ctx.strokeStyle = 'rgba(200, 220, 180, 0.35)';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(32, 8);
+          ctx.lineTo(32, 56);
+          ctx.stroke();
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.needsUpdate = true;
+          return tex;
+        }
+
+        const foliageCardTex = createLeafAlphaTexture();
+        const totalFoliageLeaves = canopyDefs.reduce((acc, d) => acc + d.count, 0);
+        const foliageCardGeo = new THREE.PlaneGeometry(0.24, 0.28);
+        // Ligero doblado en la hoja para capturar mejor la luz direccional
+        const fPos = foliageCardGeo.attributes.position;
+        for (let i = 0; i < fPos.count; i++) {
+          const fx = fPos.getX(i);
+          fPos.setZ(i, Math.abs(fx) * 0.28);
+        }
+        foliageCardGeo.computeVertexNormals();
+
+        const foliageCardMat = new THREE.MeshStandardMaterial({
+          map: foliageCardTex,
+          alphaTest: 0.45,
+          side: THREE.DoubleSide,
+          roughness: 0.72,
+          metalness: 0.02,
+          emissive: new THREE.Color(0x182609),
+          emissiveIntensity: 0.14
+        });
+
+        const foliageCardsInst = new THREE.InstancedMesh(foliageCardGeo, foliageCardMat, totalFoliageLeaves);
+        foliageCardsInst.castShadow = true;
+        foliageCardsInst.receiveShadow = true;
+
+        const foliageDummy = new THREE.Object3D();
+        const foliageColor = new THREE.Color();
+        const foliageData = [];
+        let leafIdx = 0;
+
+        canopyDefs.forEach((def, cIdx) => {
+          const cx = def.pos[0];
+          const cy = def.pos[1];
+          const cz = def.pos[2];
+          for (let i = 0; i < def.count; i++) {
+            // Distribución tipo Fibonacci / esférica en la superficie externa del racimo
+            const u = Math.random();
+            const v = Math.random();
+            const theta = 2 * Math.PI * u;
+            const phi = Math.acos(2 * v - 1);
+            const rNorm = 0.62 + Math.pow(Math.random(), 0.55) * 0.52;
+
+            const lx = Math.sin(phi) * Math.cos(theta) * def.rad * def.scale[0] * rNorm;
+            const ly = Math.cos(phi) * def.rad * def.scale[1] * rNorm;
+            const lz = Math.sin(phi) * Math.sin(theta) * def.rad * def.scale[2] * rNorm;
+
+            const px = cx + lx;
+            const py = cy + ly;
+            const pz = cz + lz;
+
+            // Orientación mirando hacia afuera con variación orgánica
+            const rx = (Math.random() - 0.5) * 1.4;
+            const ry = theta + (Math.random() - 0.5) * 1.2;
+            const rz = (Math.random() - 0.5) * 1.2;
+            const sc = 0.75 + Math.random() * 0.85;
+
+            // Gradiente de color realista: más oscuro abajo/adentro, más claro/dorado arriba/afuera
+            const heightFactor = THREE.MathUtils.clamp((py - 2.3) / 1.75, 0, 1);
+            const sunFactor = THREE.MathUtils.clamp((rNorm - 0.62) / 0.52, 0, 1);
+            const lightMix = THREE.MathUtils.clamp(heightFactor * 0.62 + sunFactor * 0.38, 0, 1);
+
+            if (lightMix < 0.35) {
+              foliageColor.copy(leafPalette[0]).lerp(leafPalette[1], lightMix / 0.35);
+            } else if (lightMix < 0.68) {
+              foliageColor.copy(leafPalette[1]).lerp(leafPalette[3], (lightMix - 0.35) / 0.33);
+            } else {
+              foliageColor.copy(leafPalette[3]).lerp(
+                Math.random() > 0.86 ? leafPalette[5] : leafPalette[4],
+                (lightMix - 0.68) / 0.32
+              );
+            }
+
+            foliageDummy.position.set(px, py, pz);
+            foliageDummy.rotation.set(rx, ry, rz);
+            foliageDummy.scale.setScalar(sc);
+            foliageDummy.updateMatrix();
+            foliageCardsInst.setMatrixAt(leafIdx, foliageDummy.matrix);
+            foliageCardsInst.setColorAt(leafIdx, foliageColor);
+
+            foliageData.push({
+              x: px, y: py, z: pz,
+              rx, ry, rz, sc,
+              phase: cIdx * 1.1 + i * 0.37,
+              amp: 0.04 + Math.random() * 0.05
+            });
+            leafIdx++;
+          }
+        });
+
+        foliageCardsInst.instanceMatrix.needsUpdate = true;
+        if (foliageCardsInst.instanceColor) foliageCardsInst.instanceColor.needsUpdate = true;
+        treeGroup.add(foliageCardsInst);
+
+        // Nido de hornero en la rama izquierda con borde 3D y luz interior cálida
         const nestGroup = new THREE.Group();
-        nestGroup.position.set(-0.92, 2.18, 0.28);
+        nestGroup.position.set(-0.92, 2.34, 0.28);
         treeGroup.add(nestGroup);
 
         const nestBodyGeo = new THREE.SphereGeometry(0.32, 16, 12);
@@ -2478,6 +2462,13 @@
         holeMesh.position.set(0.12, 0.02, 0.29);
         holeMesh.rotation.y = 0.36;
         nestGroup.add(holeMesh);
+
+        // Borde de barro 3D en la entrada del nido
+        const holeRimGeo = new THREE.TorusGeometry(0.135, 0.028, 8, 18);
+        const holeRim = new THREE.Mesh(holeRimGeo, nestMat);
+        holeRim.position.set(0.12, 0.02, 0.285);
+        holeRim.rotation.y = 0.36;
+        nestGroup.add(holeRim);
 
         const nestInnerGlow = new THREE.PointLight(0xf7d070, 0, 1.4);
         nestInnerGlow.position.set(0.1, 0.02, 0.22);
@@ -2581,7 +2572,7 @@
           treeGroup.add(cap);
         });
 
-        // Partículas instanciadas cayendo desde la copa (hojas y destellos dorados)
+        // Partículas instanciadas cayendo desde la copa
         const leafCount = prefersReducedMotion ? 10 : 34;
         const leafGeo = new THREE.OctahedronGeometry(0.042, 0);
         leafGeo.scale(1.3, 0.35, 0.85);
@@ -2631,14 +2622,13 @@
         }
         treeGroup.add(firefliesInst);
 
-        // Textura oficial de WhatsApp (logo real con globo de diálogo y auricular telefónico)
+        // Textura oficial de WhatsApp
         function createWhatsAppBadgeTexture() {
           const c = document.createElement('canvas');
           c.width = 256;
           c.height = 256;
           const ctx = c.getContext('2d');
 
-          // Fondo circular verde oficial de WhatsApp con sombra y borde crema
           ctx.save();
           ctx.shadowColor = 'rgba(0, 0, 0, 0.38)';
           ctx.shadowBlur = 14;
@@ -2655,7 +2645,6 @@
           ctx.arc(128, 128, 108, 0, Math.PI * 2);
           ctx.stroke();
 
-          // Vector oficial de WhatsApp escalado al centro del círculo
           ctx.save();
           ctx.translate(56, 56);
           ctx.scale(6.0, 6.0);
@@ -2673,7 +2662,7 @@
 
         const waBadgeTexture = createWhatsAppBadgeTexture();
 
-        // Constructor de ave low-poly suavizada (doble de triángulos en cuerpo, pecho y cabeza)
+        // Constructor de ave low-poly suavizada con cresta y brillo en ojos
         function createBird(options = {}) {
           const {
             bodyColor = 0xefb45b,
@@ -2709,19 +2698,16 @@
             flatShading: true
           });
 
-          // Torso con subdivisión 2 (doble de polígonos para silueta más orgánica)
           const torso = new THREE.Mesh(new THREE.IcosahedronGeometry(0.148, 2), bodyMat);
           torso.scale.set(0.92, 0.96, 1.32);
           torso.castShadow = true;
           root.add(torso);
 
-          // Pecho con respiración
           const chest = new THREE.Mesh(new THREE.IcosahedronGeometry(0.118, 2), bellyMat);
           chest.position.set(0, -0.02, 0.065);
           chest.scale.set(0.88, 0.88, 1.05);
           root.add(chest);
 
-          // Cabeza y pico articulado
           const headGroup = new THREE.Group();
           headGroup.position.set(0, 0.115, 0.125);
           root.add(headGroup);
@@ -2730,7 +2716,7 @@
           head.castShadow = true;
           headGroup.add(head);
 
-          // Ojos
+          // Ojos con brillo especular
           const eyeMat = new THREE.MeshBasicMaterial({ color: 0x0d0705 });
           const eyeGeo = new THREE.SphereGeometry(0.015, 10, 10);
           const eyeL = new THREE.Mesh(eyeGeo, eyeMat);
@@ -2739,13 +2725,28 @@
           eyeR.position.set(-0.068, 0.022, 0.048);
           headGroup.add(eyeL, eyeR);
 
+          const glintMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+          const glintGeo = new THREE.SphereGeometry(0.0055, 6, 6);
+          const glintL = new THREE.Mesh(glintGeo, glintMat);
+          glintL.position.set(0.075, 0.027, 0.056);
+          const glintR = new THREE.Mesh(glintGeo, glintMat);
+          glintR.position.set(-0.075, 0.027, 0.056);
+          headGroup.add(glintL, glintR);
+
+          // Pequeña cresta low-poly en la cabeza
+          const crestGeo = new THREE.ConeGeometry(0.028, 0.065, 4);
+          const crest = new THREE.Mesh(crestGeo, wingMat);
+          crest.position.set(0, 0.095, -0.015);
+          crest.rotation.x = -0.45;
+          headGroup.add(crest);
+
           // Mandíbula superior
           const upperBeak = new THREE.Mesh(new THREE.ConeGeometry(0.026, 0.085, 8), beakMat);
           upperBeak.rotation.x = Math.PI / 2;
           upperBeak.position.set(0, 0.004, 0.115);
           headGroup.add(upperBeak);
 
-          // Mandíbula inferior articulada (para trinar/hablar)
+          // Mandíbula inferior articulada
           const lowerBeakGroup = new THREE.Group();
           lowerBeakGroup.position.set(0, -0.008, 0.075);
           const lowerBeak = new THREE.Mesh(new THREE.ConeGeometry(0.021, 0.072, 8), beakMat);
@@ -2769,7 +2770,7 @@
             root.add(waBadge);
           }
 
-          // Patitas articuladas con deditos (se despliegan al posarse, se recogen al volar)
+          // Patitas articuladas
           const legsGroup = new THREE.Group();
           legsGroup.position.set(0, -0.105, 0.01);
           root.add(legsGroup);
@@ -2842,7 +2843,7 @@
           tailGroup.add(tailLeft, tailRight);
           root.add(tailGroup);
 
-          // Hitbox esférico amplio para clic/toque cómodo
+          // Hitbox esférico
           const hitbox = new THREE.Mesh(
             new THREE.SphereGeometry(0.42, 8, 8),
             new THREE.MeshBasicMaterial({ visible: false })
@@ -2909,7 +2910,7 @@
         });
         bird2.root.visible = false;
 
-        // Estelas luminosas de vuelo y destellos dorados al interactuar
+        // Destellos dorados al interactuar
         const sparkleCount = 36;
         const sparkleGeo = new THREE.OctahedronGeometry(0.038, 0);
         const sparkleMat = new THREE.MeshBasicMaterial({
@@ -2956,7 +2957,6 @@
           }
         }
 
-        // Referencias DOM y proyección 2D -> 3D para posar aves sobre títulos
         const dragHintEl = document.getElementById('dragHint');
         const serviciosTitleEl = document.getElementById('serviciosTitle');
         const escribimeTitleEl = document.getElementById('escribimeTitle');
@@ -2981,7 +2981,7 @@
           return out;
         }
 
-        // Audio sintetizado con Web Audio API: trino fuerte y melodioso al tocar/hacer clic en un pájaro
+        // Audio sintetizado con Web Audio API
         let audioCtx = null;
         function playChirpSound() {
           if (prefersReducedMotion) return;
@@ -2992,7 +2992,6 @@
             if (audioCtx.state === 'suspended') audioCtx.resume();
             const now = audioCtx.currentTime;
 
-            // Dos notas de trino claras y potentes
             const notes = [
               { start: 0, f1: 1950, f2: 2850, f3: 2250, dur: 0.13 },
               { start: 0.15, f1: 2150, f2: 3150, f3: 2500, dur: 0.16 }
@@ -3029,11 +3028,11 @@
               subOsc.stop(t0 + n.dur + 0.03);
             });
           } catch (err) {
-            // Ignorar bloqueo de autoplay si ocurre
+            // Ignorar bloqueo de autoplay
           }
         }
 
-        // Interacción con el árbol (arrastre, inercia, teclado y parallax de puntero)
+        // Interacción con el árbol
         let isDragging = false;
         let lastPointerX = 0;
         let rotVelocity = 0;
@@ -3049,7 +3048,6 @@
           }
         }
 
-        // Raycaster para detectar hover y clic/toque sobre ambos pájaros
         const raycaster = new THREE.Raycaster();
         const pointerNDC = new THREE.Vector2();
 
@@ -3073,7 +3071,6 @@
         window.addEventListener('pointerdown', (e) => {
           const hitBird = getHoveredBird(e.clientX, e.clientY);
           if (hitBird) {
-            // Al hacer clic sobre el pájaro: solo aletear enérgicamente y trinar fuerte
             hitBird.boostTimer = 1.45;
             playChirpSound();
             return;
@@ -3129,7 +3126,6 @@
           applyCameraOffset();
         }, { passive: true });
 
-        // Actualización de mecánica de vuelo, aterrizaje, patitas y estelas de cada ave
         function updateBirdMechanics(bird, dt, elapsed, isFlying, speedMag, yawRate, pitchAngle) {
           if (bird.wasFlying && !isFlying) {
             bird.landBounceTimer = 0.58;
@@ -3137,7 +3133,6 @@
           }
           bird.wasFlying = isFlying;
 
-          // Despliegue suave de patitas al posarse y retracción al volar
           const targetLegDeploy = isFlying ? 0 : 1;
           bird.legDeploy += (targetLegDeploy - bird.legDeploy) * Math.min(1, dt * 11);
           bird.legsGroup.scale.setScalar(Math.max(0.01, bird.legDeploy));
@@ -3162,7 +3157,6 @@
             bird.boostTimer = Math.max(0, bird.boostTimer - dt);
           }
 
-          // Pico y cabeza animados: trinando/hablando cuando tiene WhatsApp activo o al hacer clic
           let chirpOpen = 0;
           if (bird.boostTimer > 0.25) {
             chirpOpen = Math.abs(Math.sin((1.45 - bird.boostTimer) * 32)) * 0.54;
@@ -3177,7 +3171,6 @@
           }
           bird.lowerBeakGroup.rotation.x = chirpOpen;
 
-          // Flotación suave del ícono de WhatsApp sobre la cabeza
           if (bird.waBadge && bird.waBadge.visible) {
             bird.waBadge.position.y = 0.36 + Math.sin(elapsed * 4.5) * 0.032;
             const pulseWa = 0.32 + (bird.isTalking ? Math.max(0, Math.sin(elapsed * 16)) * 0.035 : 0);
@@ -3208,13 +3201,12 @@
           const fanSpread = isFlying ? (isGliding ? 0.36 : 0.18) : 0.08;
           bird.tailLeft.rotation.y = fanSpread;
           bird.tailRight.rotation.y = -fanSpread;
-          bird.tailGroup.rotation.x = isFlying ? -0.15 + Math.sin(bird.flapPhase * 0.5) * 0.08 : -0.28;
+          bird.tailGroup.rotation.x = isFlying ? -0.15 + Math.sin(bird.flapPhase * 0.5) * 0.08 : -0.28 + Math.sin(elapsed * 2.2) * 0.03;
 
           const targetBank = isFlying ? THREE.MathUtils.clamp(-yawRate * 0.28, -0.55, 0.55) : 0;
           bird.root.rotation.z += (targetBank - bird.root.rotation.z) * Math.min(1, dt * 8);
           bird.root.rotation.x += ((isFlying ? pitchAngle : 0) - bird.root.rotation.x) * Math.min(1, dt * 8);
 
-          // Estelas luminosas en vuelo
           if (isFlying && !prefersReducedMotion) {
             bird.trailHistory.unshift(bird.root.position.clone());
             if (bird.trailHistory.length > bird.trailMeshes.length) {
@@ -3239,7 +3231,6 @@
           }
         }
 
-        // Bucle principal de animación 3D
         const clock = new THREE.Clock();
         const nestWorldPos = new THREE.Vector3();
         const nestPerchPos = new THREE.Vector3();
@@ -3250,9 +3241,8 @@
         let prevYaw1 = 0;
         let prevYaw2 = 0;
 
-        // Estado persistente del Pájaro 2 en "Servicios"
         const bird2State = {
-          phase: 'idle', // 'idle' | 'flying_in' | 'perched' | 'flying_out'
+          phase: 'idle',
           progress: 0,
           perchedScrollY: 0,
           flyOutStart: new THREE.Vector3(),
@@ -3274,14 +3264,12 @@
           const sy = getScrollY();
           const vh = window.innerHeight || 1;
 
-          // Cursor halo suave
           if (cursorHalo && isFinePointer && !prefersReducedMotion) {
             haloX += (cursorX - haloX) * 0.18;
             haloY += (cursorY - haloY) * 0.18;
             cursorHalo.style.transform = `translate3d(${haloX.toFixed(1)}px, ${haloY.toFixed(1)}px, 0)`;
           }
 
-          // Rotación e inercia del árbol + desplazamiento vertical por scroll
           const scrollRatio = Math.min(1.35, sy / vh);
           if (!isDragging) {
             rotVelocity *= 0.94;
@@ -3290,10 +3278,9 @@
           const scrollSpin = prefersReducedMotion ? 0 : scrollRatio * 1.15;
           currentRotY += (targetRotY + scrollSpin - currentRotY) * Math.min(1, dt * 6.5);
           treeGroup.rotation.y = currentRotY;
-          treeGroup.position.y = baseTreeY + scrollRatio * 4.6;
+          treeGroup.position.y = scrollRatio * 4.6;
           treeGroup.visible = sy < vh * 1.35;
 
-          // Paralaje sutil de cámara con puntero
           if (isFinePointer && !prefersReducedMotion) {
             const targetCamX = baseCamPos.x + pointerNormX * 0.45;
             const targetCamY = baseCamPos.y - pointerNormY * 0.32;
@@ -3302,7 +3289,6 @@
             camera.lookAt(0, 1.85, 0);
           }
 
-          // Luz cenital rotativa y respiración de rayos de sol
           dirLight.position.x = Math.cos(elapsed * 0.22) * 6.5;
           dirLight.position.z = Math.sin(elapsed * 0.22) * 6.5 + 3.5;
           sunShaftSpot.intensity = 1.15 + Math.sin(elapsed * 1.4) * 0.22;
@@ -3311,12 +3297,19 @@
             gr.mesh.material.opacity = 0.032 + Math.sin(elapsed * 1.1 + gr.phase) * 0.015;
           });
 
-          // Viento en copas y césped
+          // Viento orgánico en copas y césped
           if (!prefersReducedMotion) {
             canopyMeshes.forEach((cm) => {
               cm.mesh.position.x = cm.basePos.x + Math.sin(elapsed * 1.35 + cm.phase) * 0.025;
               cm.mesh.position.y = cm.basePos.y + Math.cos(elapsed * 1.1 + cm.phase) * 0.018;
+              cm.mesh.rotation.z = Math.sin(elapsed * 1.25 + cm.phase) * 0.028;
+              cm.mesh.rotation.x = Math.cos(elapsed * 0.95 + cm.phase) * 0.018;
             });
+
+            // Movimiento de brisa suave en el racimo completo de hojas instanciadas
+            foliageCardsInst.position.x = Math.sin(elapsed * 1.25) * 0.02;
+            foliageCardsInst.position.y = Math.cos(elapsed * 0.95) * 0.012;
+            foliageCardsInst.rotation.z = Math.sin(elapsed * 1.15) * 0.018;
 
             for (let i = 0; i < grassCount; i++) {
               const gd = grassData[i];
@@ -3330,7 +3323,6 @@
             grassInst.instanceMatrix.needsUpdate = true;
           }
 
-          // Hojas cayendo y luciérnagas ascendentes
           if (leafBurstTimer > 0) leafBurstTimer = Math.max(0, leafBurstTimer - dt);
           const fallMult = leafBurstTimer > 0 ? 2.4 : 1.0;
 
@@ -3374,7 +3366,6 @@
           }
           firefliesInst.instanceMatrix.needsUpdate = true;
 
-          // Actualizar destellos dorados al hacer clic en los pájaros
           let anySparkle = false;
           for (let i = 0; i < sparkleCount; i++) {
             const sp = sparkles[i];
@@ -3400,13 +3391,11 @@
           }
           if (anySparkle) sparkleInst.instanceMatrix.needsUpdate = true;
 
-          // Detectar proximidad a sección Contacto (#contacto / Escribime)
           const contactRect = escribimeTitleEl ? escribimeTitleEl.getBoundingClientRect() : null;
           const contactEnter = contactRect
             ? THREE.MathUtils.clamp((vh * 0.92 - contactRect.top) / (vh * 0.42), 0, 1)
             : 0;
 
-          // Comportamiento de Pájaro 1 (árbol / nido en Hero y Escribime en Contacto)
           prevBird1Pos.copy(bird1.root.position);
           let bird1Flying = true;
           bird1.isTalking = false;
@@ -3438,12 +3427,11 @@
             bird1.root.visible = sy < vh * 1.35;
 
             nestGroup.getWorldPosition(nestWorldPos);
-            nestPerchPos.copy(nestWorldPos).add(new THREE.Vector3(0.02, 0.36, 0.06));
+            nestPerchPos.copy(nestWorldPos).add(new THREE.Vector3(0.0, 0.49, 0.03));
             const holeWorldPos = nestWorldPos.clone().add(new THREE.Vector3(0.14, 0.03, 0.31));
 
             const cycle = elapsed % 16;
             if (cycle < 6.5) {
-              // Órbita elegante alrededor de la copa
               const orbitAng = elapsed * 0.95;
               const rx = 2.45;
               const rz = 2.05;
@@ -3455,21 +3443,18 @@
               bird1.headGroup.rotation.set(0, 0, 0);
               bird1Flying = true;
             } else if (cycle < 8.2) {
-              // Aproximación y aterrizaje sobre el nido
               const t = (cycle - 6.5) / 1.7;
               const ease = 1 - Math.pow(1 - t, 3);
               bird1.root.position.lerp(nestPerchPos, Math.min(1, dt * (3 + ease * 6)));
               bird1.root.rotation.y = 0.35;
               bird1Flying = t < 0.85;
             } else if (cycle < 10.6) {
-              // Posado sobre el nido mirando alrededor
               bird1.root.position.copy(nestPerchPos);
               bird1.root.rotation.y = 0.35 + Math.sin(elapsed * 2.1) * 0.25;
               bird1.headGroup.rotation.y = Math.sin(elapsed * 3.4) * 0.38;
               bird1.headGroup.rotation.x = Math.max(0, Math.sin(elapsed * 2.2)) * 0.16;
               bird1Flying = false;
             } else if (cycle < 14.2) {
-              // Entra al nido y asoma la cabeza por el orificio iluminado
               bird1.root.position.lerp(holeWorldPos, Math.min(1, dt * 5));
               bird1.root.rotation.y = 0.36;
               bird1.headGroup.rotation.y = Math.sin(elapsed * 3.8) * 0.42;
@@ -3477,7 +3462,6 @@
               nestInnerGlow.intensity = 0.85 + Math.sin(elapsed * 4) * 0.2;
               bird1Flying = false;
             } else {
-              // Sale del nido y retoma el vuelo orbital
               const t = (cycle - 14.2) / 1.8;
               const launchTarget = new THREE.Vector3(
                 treeGroup.position.x + 2.45,
@@ -3498,7 +3482,6 @@
           const pitch1 = -velBird1.y * 0.12;
           updateBirdMechanics(bird1, dt, elapsed, bird1Flying, velBird1.length(), yawRate1, pitch1);
 
-          // Comportamiento de Pájaro 2 (vuela a "Servicios", se posa y sale volando al volver a hacer scroll)
           const servRect = serviciosTitleEl ? serviciosTitleEl.getBoundingClientRect() : null;
           const inServiciosZone = servRect ? (servRect.top < vh * 0.85 && servRect.bottom > 40) : false;
 
@@ -3541,7 +3524,7 @@
               bird2.headGroup.rotation.x = Math.max(0, Math.sin(elapsed * 2.5)) * 0.14;
               bird2Flying = false;
 
-              if (Math.abs(sy - bird2State.perchedScrollY) > 48) {
+              if (Math.abs(sy - bird2State.perchedScrollY) > 120) {
                 bird2State.phase = 'flying_out';
                 bird2State.progress = 0;
                 bird2State.flyOutStart.copy(bird2.root.position);
@@ -3583,6 +3566,43 @@
 
       initWebGL();
     })();
+  </script>
+
+  <!-- LENIS -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.31/dist/lenis.css" />
+  <script src="https://unpkg.com/lenis@1.3.31/dist/lenis.min.js"></script>
+  <script>
+    const lenis = new Lenis({
+      autoRaf: true,
+      duration: 1.2,
+      smoothWheel: true,
+      anchors: false,
+      autoToggle: false
+    });
+    window.lenis = lenis;
+
+    // Sincronizar Lenis con GSAP ScrollTrigger si están disponibles
+    if (window.gsap && window.ScrollTrigger) {
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on('scroll', ScrollTrigger.update);
+      window.addEventListener('load', () => {
+        ScrollTrigger.refresh();
+      });
+    }
+
+    // Sincronizar revelado progresivo de H1 con el scroll suave de Lenis
+    lenis.on('scroll', () => {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      document.querySelectorAll('h1.h1-scroll-reveal').forEach((h1) => {
+        const rect = h1.getBoundingClientRect();
+        const start = vh * 0.96;
+        const end = vh * 0.58;
+        const raw = (start - rect.top) / Math.max(1, start - end);
+        const progress = Math.max(0, Math.min(1, raw));
+        const eased = 1 - Math.pow(1 - progress, 3);
+        h1.style.setProperty('--h1-progress', eased.toFixed(4));
+      });
+    });
   </script>
 </body>
 </html>
