@@ -255,7 +255,7 @@
       bottom: 0;
       width: 100%;
       height: 2px;
-     /* background: linear-gradient(90deg, var(--copper), var(--gold));*/
+      background: linear-gradient(90deg, var(--copper), var(--gold));
       transform: scaleX(0);
       transform-origin: right center;
       transition: transform 0.35s var(--ease-out);
@@ -1154,17 +1154,36 @@
 
     /* Responsive */
     @media (max-width: 920px) {
+      .hero {
+        align-items: flex-end;
+        padding: 5.5rem 0 3.25rem;
+      }
+
       .hero-grid {
         grid-template-columns: 1fr;
-        padding-top: 1rem;
+        padding-top: 0;
+        align-items: end;
+      }
+
+      .hero-content {
+        margin-top: 42svh;
+        max-width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-intro {
+        max-width: 100%;
       }
 
       .tree-aura {
         right: 50%;
         transform: translateX(50%);
-        top: 38vh;
-        width: 82vw;
-        height: 82vw;
+        top: 6vh;
+        width: 84vw;
+        height: 84vw;
       }
 
       .services-grid {
@@ -1350,7 +1369,7 @@
       width: 100%;
       height: 3px;
       margin-top: 0.18em;
-     
+      background: linear-gradient(90deg, var(--copper), var(--gold), transparent);
       transform: scaleX(0);
       transform-origin: left center;
       transition: transform 0.9s var(--ease-out) 0.25s;
@@ -2135,12 +2154,15 @@
         const treeGroup = new THREE.Group();
         scene.add(treeGroup);
 
+        let mobileTreeBaseY = 0;
+
         function applyCameraOffset() {
           const isMobile = window.innerWidth <= 920;
           camera.aspect = window.innerWidth / Math.max(1, window.innerHeight);
           camera.updateProjectionMatrix();
           treeGroup.position.x = isMobile ? 0 : 2.35;
-          treeGroup.scale.setScalar(isMobile ? 0.78 : 0.96);
+          mobileTreeBaseY = isMobile ? 1.55 : 0;
+          treeGroup.scale.setScalar(isMobile ? 0.68 : 0.96);
         }
         applyCameraOffset();
 
@@ -3278,7 +3300,7 @@
           const scrollSpin = prefersReducedMotion ? 0 : scrollRatio * 1.15;
           currentRotY += (targetRotY + scrollSpin - currentRotY) * Math.min(1, dt * 6.5);
           treeGroup.rotation.y = currentRotY;
-          treeGroup.position.y = scrollRatio * 4.6;
+          treeGroup.position.y = mobileTreeBaseY + scrollRatio * 4.6;
           treeGroup.visible = sy < vh * 1.35;
 
           if (isFinePointer && !prefersReducedMotion) {
